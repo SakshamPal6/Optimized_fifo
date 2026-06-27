@@ -1,0 +1,26 @@
+# Simulator outputs
+dump.vcd
+*.vcd
+*.wdb
+*.jou
+*.log
+*.pb
+*.str
+*.vpd
+*.fsdb
+
+# Vivado generated directories
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.srcs/
+*.gen/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
